@@ -1,0 +1,19 @@
+{
+  "news": [
+    {
+      "title": "Bem-vindo ao Servidor!",
+      "description": "Nosso servidor acaba de receber uma grande atualização com novos sistemas e correções.",
+      "image": "http://seusite.com/imagens/atualizacao1.png"
+    },
+    {
+      "title": "Evento Especial",
+      "description": "Participe do evento desta semana e ganhe recompensas exclusivas!",
+      "image": "http://seusite.com/imagens/evento.png"
+    },
+    {
+      "title": "Novidades em Breve",
+      "description": "Estamos trabalhando em novos recursos incríveis. Fique ligado!",
+      "image": "http://seusite.com/imagens/novidades.png"
+    }
+  ]
+}
